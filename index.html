@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>漢皇生命禮儀 — 中式禮儀服務規劃書與報價單</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 8mm 11mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: "DFKai-SB", "BiauKai", "標楷體", "Noto Sans TC", sans-serif;
+      font-size: 14px;
+      color: #111827;
+      background: #f3f4f6;
+      line-height: 1.35;
+    }
+
+    /* 螢幕端：互動設定區 */
+    .control-panel {
+      max-width: 960px;
+      margin: 0 auto 24px;
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 22px 24px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      font-family: "DFKai-SB", "BiauKai", "標楷體", "Noto Sans TC", sans-serif;
+      font-size: 14px;
+    }
+
+    .control-panel h2 {
+      margin: 0 0 14px;
+      font-size: 18px;
+      color: #78350f;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 8px;
+    }
+
+    .section-subtitle {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1f2937;
+      margin: 16px 0 8px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #374151;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="password"],
+    select {
+      width: 100%;
+      padding: 6px 8px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      font-family: "DFKai-SB", "BiauKai", "標楷體", "Noto Sans TC", sans-serif;
+      font-size: 14px;
+      background: #ffffff;
+    }
+
+    details.service-details {
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      background: #fafafa;
+    }
+
+    details.service-details summary {
+      font-weight: 700;
+      font-size: 14px;
+      color: #78350f;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .editor-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      margin-bottom: 10px;
+      font-size: 14px;
+      background: #ffffff;
+    }
+
+    .editor-table th,
+    .editor-table td {
+      border: 1px solid #e5e7eb;
+      padding: 5px 6px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    .editor-table th {
+      background: #f3f4f6;
+    }
+
+    .btn-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    button {
+      padding: 8px 15px;
+      border: none;
+      border-radius: 6px;
+      font-family: "DFKai-SB", "BiauKai", "標楷體", "Noto Sans TC", sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-add {
+      background: #f3f4f6;
+      color: #1f2937;
+      border: 1px solid #d1d5db;
+    }
+
+    .btn-add:hover {
+      background: #e5e7eb;
+    }
+
+    .btn-reset {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+    }
+
+    .btn-reset:hover {
+      background: #fde68a;
+    }
+
+    .btn-save {
+      background: #1d4ed8;
+      color: #ffffff;
+    }
+
+    .btn-save:hover {
+      background: #1e40af;
+    }
+
+    .btn-generate {
+      background: #92400e;
+      color: #ffffff;
+    }
+
+    .btn-print {
+      background: #0f766e;
+      color: #ffffff;
+    }
+
+    .btn-del {
+      padding: 4px 9px;
+      font-size: 14px;
+      background: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .btn-del:hover {
+      background: #fecaca;
+    }
+
+    .save-status {
+      font-size: 14px;
+      font-weight: 700;
+      margin-left: 4px;
+    }
+
+    /* A4 紙張頁容器 */
+    .a4-page {
+      width: 210mm;
+      margin: 0 auto 24px;
+      background: #ffffff;
+      padding: 8mm 11mm;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+      font-family: "DFKai-SB", "BiauKai", "標楷體", "Noto Sans TC", sans-serif;
+      font-size: 14px;
+    }
+
+    /* 品牌抬頭 */
+    .brand-header {
+      text-align: center;
+      margin-bottom: 3px;
+    }
+
+    .brand-title-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-emblem {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 2px solid #b45309;
+      color: #b45309;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .brand-zh {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: #1f2937;
+      margin: 0;
+    }
+
+    .brand-en {
+      font-size: 14px;
+      letter-spacing: 1px;
+      color: #4b5563;
+      margin-top: 0;
+    }
+
+    .case-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 600;
+      margin: 3px 0 2px;
+    }
+
+    .underline-val {
+      display: inline-block;
+      min-width: 110px;
+      border-bottom: 1px solid #111827;
+      text-align: center;
+      padding: 0 8px;
+      font-size: 14px;
+    }
+
+    /* 中式禮儀服務明細表 */
+    .service-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.2;
+    }
+
+    .service-table th.main-title {
+      border: 1.5px solid #111827;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      padding: 2px 0;
+      text-align: center;
+      background: #ffffff;
+    }
+
+    .service-table tr.cat-row td {
+      border: 1.5px solid #111827;
+      background: #e5e7eb;
+      font-weight: 700;
+      text-align: center;
+      padding: 1px 6px;
+      font-size: 14px;
+    }
+
+    .service-table tr.item-row td {
+      border-left: 1.5px solid #111827;
+      border-right: 1.5px solid #111827;
+      padding: 0.5px 10px;
+      font-size: 14px;
+    }
+
+    .service-table tr.item-row.last-in-cat td {
+      border-bottom: 1.5px solid #111827;
+      padding-bottom: 1.5px;
+    }
+
+    .col-sname {
+      width: 34%;
+      padding-left: 14px !important;
+      font-weight: 600;
+    }
+
+    .col-sqty {
+      width: 14%;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    .col-snote {
+      width: 52%;
+      font-weight: 600;
+    }
+
+    /* 基礎規劃書金額與注意事項框 */
+    .base-box {
+      border: 1.5px solid #111827;
+      border-top: none;
+      padding: 6px 10px;
+      margin-bottom: 7px;
+      font-size: 14px;
+    }
+
+    .base-amount-line {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .base-amount-num {
+      display: inline-block;
+      min-width: 120px;
+      border-bottom: 1.5px solid #111827;
+      text-align: center;
+      padding: 0 10px;
+      font-size: 14px;
+    }
+
+    .base-notes {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 14px;
+      line-height: 1.3;
+    }
+
+    /* 更添項目表格 */
+    .addon-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.25;
+    }
+
+    .addon-table th,
+    .addon-table td {
+      border: 1.5px solid #111827;
+      padding: 2.5px 7px;
+      font-size: 14px;
+    }
+
+    .addon-table thead th {
+      background: #e5e7eb;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .addon-table tbody tr {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .text-right {
+      text-align: right;
+    }
+
+    .addon-subtotal-cell {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 4px !important;
+    }
+
+    /* 總計公式區 */
+    .grand-total-line {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      margin: 7px 0 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .total-slot {
+      display: inline-block;
+      min-width: 90px;
+      border-bottom: 1.5px solid #111827;
+      text-align: center;
+      padding: 0 6px;
+      font-size: 14px;
+    }
+
+    /* 放大後的簽章區與頁尾資訊 */
+    .sign-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 6px 0 6px;
+      font-size: 14px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .sign-box {
+      flex: 1;
+      border: 1.5px solid #374151;
+      border-radius: 4px;
+      padding: 8px 12px;
+      min-height: 92px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .doc-footer {
+      margin-top: 6px;
+      padding-top: 4px;
+      border-top: 1px solid #9ca3af;
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.3;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        background: #ffffff;
+        font-family: "DFKai-SB", "BiauKai", "標楷體", "Noto Sans TC", sans-serif;
+        font-size: 14px;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .a4-page {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .page-1 {
+        page-break-after: always;
+        break-after: page;
+      }
+
+      .sign-box {
+        min-height: 86px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 操作與試算區（列印自動隱藏） -->
+  <div class="control-panel no-print">
+    <h2>漢皇生命禮儀 — 禮儀服務規劃與更添費用設定</h2>
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="inCaseName">案名／家屬姓名</label>
+        <input id="inCaseName" type="text" value="陳王腰" oninput="renderAll()" />
+      </div>
+      <div class="form-group">
+        <label for="inDateText">日期（民國年月）</label>
+        <input id="inDateText" type="text" value="113 年 1 月" oninput="renderAll()" />
+      </div>
+      <div class="form-group">
+        <label for="inBasePrice">本規劃書金額（元）</label>
+        <input id="inBasePrice" type="number" value="210000" step="1000" oninput="renderAll()" />
+      </div>
+    </div>
+
+    <div class="form-grid-2">
+      <div class="form-group">
+        <label for="inStaffName">承辦專員</label>
+        <input id="inStaffName" type="text" placeholder="請輸入承辦專員姓名" />
+      </div>
+      <div class="form-group">
+        <label for="inAuthToken">存檔暗號</label>
+        <input id="inAuthToken" type="password" value="HH_8817_2026" placeholder="請輸入內部存檔暗號" />
+      </div>
+    </div>
+
+    <!-- 中式禮儀服務細項調整 -->
+    <details class="service-details" open>
+      <summary>▾ 中式禮儀服務規劃細項（支援勾選、編輯、新增、刪除）</summary>
+      <table class="editor-table">
+        <thead>
+          <tr>
+            <th style="width:48px;">勾選</th>
+            <th style="width:82px;">頁次</th>
+            <th style="width:125px;">服務階段</th>
+            <th>服務項目名稱</th>
+            <th style="width:95px;">數量/單位</th>
+            <th>說明備註</th>
+            <th style="width:70px;">操作</th>
+          </tr>
+        </thead>
+        <tbody id="serviceEditorRows"></tbody>
+      </table>
+      <div class="btn-bar" style="margin-top:8px;">
+        <button type="button" class="btn-add" onclick="addServiceRow()">＋ 新增禮儀服務項目</button>
+      </div>
+    </details>
+
+    <!-- 更添項目試算編輯 -->
+    <div class="section-subtitle">更添費用項目試算</div>
+    <table class="editor-table">
+      <thead>
+        <tr>
+          <th style="width:48px;">勾選</th>
+          <th>更添項目名稱</th>
+          <th style="width:80px;">數量</th>
+          <th style="width:72px;">單位</th>
+          <th style="width:105px;">單價(元)</th>
+          <th>備註說明</th>
+          <th style="width:70px;">操作</th>
+        </tr>
+      </thead>
+      <tbody id="addonEditorRows"></tbody>
+    </table>
+
+    <div class="btn-bar">
+      <button type="button" class="btn-add" onclick="addCustomRow()">＋ 新增自訂更添項目</button>
+      <button type="button" class="btn-reset" onclick="resetToDefault()">↺ 恢復預設項目與金額</button>
+      <button type="button" class="btn-generate" onclick="renderAll()">更新規劃書畫面</button>
+      <button type="button" class="btn-save" onclick="saveToGoogleSheet()">儲存至 Google Sheet</button>
+      <button type="button" class="btn-print" onclick="window.print()">列印 / 另存 A4 PDF（2頁）</button>
+      <span id="saveStatus" class="save-status"></span>
+    </div>
+  </div>
+
+  <!-- 第 1 頁 A4：中式禮儀服務明細 -->
+  <section class="a4-page page-1">
+    <header class="brand-header">
+      <div class="brand-title-row">
+        <div class="brand-emblem">漢皇</div>
+        <div>
+          <h1 class="brand-zh">漢皇生命禮儀</h1>
+          <div class="brand-en">Han Huang Life Service</div>
+        </div>
+      </div>
+      <div class="case-row">
+        <div>案名：<span id="outCaseName1" class="underline-val">陳王腰</span></div>
+        <div><span id="outDateText1" class="underline-val">113 年 1 月</span></div>
+      </div>
+    </header>
+
+    <table class="service-table">
+      <thead>
+        <tr>
+          <th colspan="3" class="main-title">中式禮儀服務</th>
+        </tr>
+      </thead>
+      <tbody id="servicePage1Body"></tbody>
+    </table>
+
+    <footer class="doc-footer">
+      <div>服務地區：<br />台南、嘉義、高雄、屏東</div>
+      <div style="text-align:right;">
+        24小時 06-5939301<br />服務專線：0932771242
+      </div>
+    </footer>
+  </section>
+
+  <!-- 第 2 頁 A4：第 2 頁服務細項 ＋ 規劃書金額與更添費用 ＋ 簽章區 -->
+  <section class="a4-page page-2">
+    <header class="brand-header">
+      <div class="brand-title-row">
+        <div class="brand-emblem">漢皇</div>
+        <div>
+          <h1 class="brand-zh">漢皇生命禮儀</h1>
+          <div class="brand-en">Han Huang Life Service</div>
+        </div>
+      </div>
+    </header>
+
+    <table class="service-table">
+      <tbody id="servicePage2Body"></tbody>
+    </table>
+
+    <section class="base-box">
+      <div class="base-amount-line">
+        本規劃書金額 <span id="outBaseAmount" class="base-amount-num">210,000</span> 元
+      </div>
+      <ol class="base-notes">
+        <li>本規劃書不包含火化費、點火及撿骨紅包、塔位費用、圓滿桌、拜門口祭品。</li>
+        <li>※請家屬提前準備 10 元硬幣，頭七及出殯會使用。</li>
+        <li>如需規劃書所載內容以外之服務均屬<strong>更添費用</strong>，費用另計。</li>
+      </ol>
+    </section>
+
+    <table class="addon-table">
+      <thead>
+        <tr>
+          <th style="width:32%;">更添項目</th>
+          <th style="width:16%;">數量</th>
+          <th style="width:18%;">總額</th>
+          <th style="width:34%;">備註</th>
+        </tr>
+      </thead>
+      <tbody id="outAddonBody"></tbody>
+      <tfoot>
+        <tr>
+          <td colspan="4" class="addon-subtotal-cell">
+            更添費用 <span id="outAddonTotal" class="underline-val">0</span> 元
+          </td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <div class="grand-total-line">
+      承包總額 <span id="outSummaryBase" class="total-slot">210,000</span>
+      ＋ 更添費用 <span id="outSummaryAddon" class="total-slot">0</span>
+      共 <span id="outGrandTotal" class="total-slot">210,000</span> 元
+    </div>
+
+    <div class="sign-row">
+      <div class="sign-box">
+        <div>家屬確認簽章：</div>
+        <div style="text-align:right; color:#4b5563;">日期：____ 年 ____ 月 ____ 日</div>
+      </div>
+      <div class="sign-box">
+        <div>禮儀服務專員簽章：</div>
+        <div style="text-align:right; color:#4b5563;">日期：____ 年 ____ 月 ____ 日</div>
+      </div>
+    </div>
+
+    <footer class="doc-footer">
+      <div>服務地區：<br />台南、嘉義、高雄、屏東</div>
+      <div style="text-align:right;">
+        24小時 06-5939301<br />服務專線：0932771242
+      </div>
+    </footer>
+  </section>
+
+  <script>
+    const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwut3PBxRo61lN-DCHuS1i7QHfPyXQAtsDIEe1C_6UaYAILXLVTLYMZbqqdq6H1eQwO/exec";
+    const DEFAULT_BASE_PRICE = 210000;
+
+    const CATEGORIES = [
+      "遺體接運",
+      "搭廳圍廳",
+      "遺體安置",
+      "治喪協調",
+      "入殮儀式",
+      "豎立靈位",
+      "頭七儀式",
+      "藥懺法事",
+      "出殯奠禮",
+      "返主安神位",
+      "安奉骨塔",
+      "後續關懷"
+    ];
+
+    const defaultServiceItems = [
+      { page: 1, cat: "遺體接運", name: "接體車", qty: "1 趟", note: "", checked: true },
+      { page: 1, cat: "遺體接運", name: "接體服務人員", qty: "1 名", note: "", checked: true },
+
+      { page: 1, cat: "搭廳圍廳", name: "圍廳布幔", qty: "1 式", note: "", checked: true },
+      { page: 1, cat: "搭廳圍廳", name: "水床及水床巾", qty: "1 組", note: "安置遺體用", checked: true },
+
+      { page: 1, cat: "遺體安置", name: "高級壽衣", qty: "1 套", note: "尺寸加大", checked: true },
+      { page: 1, cat: "遺體安置", name: "更衣及修容化妝", qty: "1 式", note: "", checked: true },
+      { page: 1, cat: "遺體安置", name: "蓮花水被", qty: "1 件", note: "含枕巾及底被", checked: true },
+      { page: 1, cat: "遺體安置", name: "腳尾飯", qty: "1 組", note: "", checked: true },
+      { page: 1, cat: "遺體安置", name: "腳尾臉盆", qty: "1 個", note: "燒腳尾紙使用", checked: true },
+      { page: 1, cat: "遺體安置", name: "魂轎", qty: "1 件", note: "", checked: true },
+      { page: 1, cat: "遺體安置", name: "銀紙、線香、貢香、環香", qty: "1 組", note: "", checked: true },
+
+      { page: 1, cat: "治喪協調", name: "15 吋遺像放大照", qty: "1 張", note: "含藝術框", checked: true },
+      { page: 1, cat: "治喪協調", name: "訃聞", qty: "30 份", note: "重印另計", checked: true },
+      { page: 1, cat: "治喪協調", name: "細銀紙", qty: "1 捆", note: "折銀條使用", checked: true },
+      { page: 1, cat: "治喪協調", name: "蓮花紙", qty: "12 封", note: "折蓮花使用", checked: true },
+      { page: 1, cat: "治喪協調", name: "元寶紙", qty: "3 封", note: "折元寶使用", checked: true },
+      { page: 1, cat: "治喪協調", name: "火化代辦", qty: "1 式", note: "", checked: true },
+      { page: 1, cat: "治喪協調", name: "全程禮儀人員服務", qty: "", note: "含擇日入殮及出殯、規劃治喪服務流程", checked: true },
+      { page: 1, cat: "治喪協調", name: "桌椅租用", qty: "", note: "", checked: true },
+      { page: 1, cat: "治喪協調", name: "麻苧衣租用", qty: "", note: "", checked: true },
+      { page: 1, cat: "治喪協調", name: "孝制提供", qty: "", note: "治喪期間提供子孫戴孝使用", checked: true },
+
+      { page: 1, cat: "入殮儀式", name: "入殮服務人員", qty: "1 組", note: "", checked: true },
+      { page: 1, cat: "入殮儀式", name: "高級火化棺木", qty: "1 具", note: "加大打桶棺，含封口工資", checked: true },
+      { page: 1, cat: "入殮儀式", name: "淨香粉", qty: "1 包", note: "清淨棺木使用", checked: true },
+      { page: 1, cat: "入殮儀式", name: "入殮用紙料", qty: "1 組", note: "穩固大體使用", checked: true },
+
+      { page: 1, cat: "豎立靈位", name: "靈堂布置", qty: "1 式", note: "", checked: true },
+      { page: 1, cat: "豎立靈位", name: "豎靈用品及祭品", qty: "1 式", note: "", checked: true },
+      { page: 1, cat: "豎立靈位", name: "豎靈道士", qty: "1 名", note: "", checked: true },
+
+      { page: 1, cat: "頭七儀式", name: "頭七用品及祭品", qty: "1 式", note: "", checked: true },
+      { page: 1, cat: "頭七儀式", name: "頭七道士", qty: "3 名", note: "", checked: true },
+
+      { page: 1, cat: "藥懺法事", name: "藥懺法事用品及祭品", qty: "1 式", note: "", checked: true },
+      { page: 1, cat: "藥懺法事", name: "藥懺法事道士", qty: "5 名", note: "含搭設法事壇及打城", checked: true },
+      { page: 1, cat: "藥懺法事", name: "靈厝", qty: "1 頂", note: "型號 204，二樓中式別墅，可加價升級", checked: true },
+      { page: 1, cat: "藥懺法事", name: "庫錢", qty: "1 億", note: "可加購", checked: true },
+      { page: 1, cat: "藥懺法事", name: "庫錢車", qty: "1 輛", note: "燒庫錢及靈厝使用，如未使用則改為鐵網", checked: true },
+
+      { page: 1, cat: "出殯奠禮", name: "告別式帆布", qty: "5 格", note: "16 尺，含椅子及椅套 30 組", checked: true },
+      { page: 1, cat: "出殯奠禮", name: "鮮花告別式場", qty: "1 式", note: "15 尺鮮花布置，含布幔、T 字地毯及牌樓", checked: true },
+
+      { page: 2, cat: "出殯奠禮", name: "出殯祭品", qty: "1 式", note: "", checked: true },
+      { page: 2, cat: "出殯奠禮", name: "出殯服務人員", qty: "1 組", note: "7 名人員", checked: true },
+      { page: 2, cat: "出殯奠禮", name: "雙連巾(頭白巾)", qty: "", note: "提供前來送行親戚使用", checked: true },
+      { page: 2, cat: "出殯奠禮", name: "捻香小方巾", qty: "", note: "提供前來捻香親友回禮", checked: true },
+      { page: 2, cat: "出殯奠禮", name: "專業司儀及禮生", qty: "1 組", note: "含音響", checked: true },
+      { page: 2, cat: "出殯奠禮", name: "專業樂師", qty: "1 名", note: "含音響", checked: true },
+      { page: 2, cat: "出殯奠禮", name: "開路鼓", qty: "1 輛", note: "出殯陣頭前導車，含鬧廳", checked: true },
+      { page: 2, cat: "出殯奠禮", name: "出殯道士", qty: "1 名", note: "", checked: true },
+      { page: 2, cat: "出殯奠禮", name: "高級靈車", qty: "1 輛", note: "", checked: true },
+      { page: 2, cat: "出殯奠禮", name: "遊覽車", qty: "1 輛", note: "", checked: true },
+      { page: 2, cat: "出殯奠禮", name: "骨灰罐", qty: "1 個", note: "粉玉，含刻字描金", checked: true },
+
+      { page: 2, cat: "返主安神位", name: "過火稻草及洗淨用品", qty: "1 式", note: "出殯完過火除穢及洗淨", checked: true },
+      { page: 2, cat: "返主安神位", name: "平安金(糕仔金)", qty: "", note: "", checked: true },
+      { page: 2, cat: "返主安神位", name: "安神位用品及祭品", qty: "1 式", note: "", checked: true },
+      { page: 2, cat: "返主安神位", name: "安神位道士", qty: "1 名", note: "", checked: true },
+
+      { page: 2, cat: "安奉骨塔", name: "骨塔用品及祭品", qty: "1 式", note: "", checked: true },
+      { page: 2, cat: "安奉骨塔", name: "骨塔道士", qty: "1 名", note: "", checked: true },
+
+      { page: 2, cat: "後續關懷", name: "對年合爐通知", qty: "", note: "", checked: true },
+      { page: 2, cat: "後續關懷", name: "免費禮儀諮詢", qty: "", note: "", checked: true }
+    ];
+
+    const defaultAddons = [
+      { checked: true, name: "火化費", qty: 1, unit: "式", price: 15000, note: "八德安樂園" },
+      { checked: true, name: "撿骨及點火紅包", qty: 1, unit: "式", price: 1200, note: "八德安樂園" },
+      { checked: true, name: "108 朵蓮花被", qty: 1, unit: "件", price: 2600, note: "" },
+      { checked: true, name: "增加庫錢", qty: 6.5, unit: "億", price: 5000, note: "1 億庫錢為新台幣 5000 元" },
+      { checked: true, name: "答禮毛巾", qty: 50, unit: "份", price: 0, note: "" },
+      { checked: true, name: "飲品咖啡吧+1 格歐式帳篷", qty: 1, unit: "組", price: 6000, note: "" },
+      { checked: true, name: "西樂隊", qty: 13, unit: "名", price: 1100, note: "1 名 1100 元" }
+    ];
+
+    const fmtNum = (n) => Number(n).toLocaleString("zh-Hant-TW");
+
+    function buildCatOptions(selectedCat) {
+      return CATEGORIES.map(
+        (c) => `<option value="${c}" ${c === selectedCat ? "selected" : ""}>${c}</option>`
+      ).join("");
+    }
+
+    function appendServiceRow(item = { page: 1, cat: "出殯奠禮", name: "新增服務項目", qty: "1 式", note: "", checked: true }) {
+      const tbody = document.getElementById("serviceEditorRows");
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td style="text-align:center;">
+          <input type="checkbox" class="sv-check" ${item.checked ? "checked" : ""} onchange="renderAll()" />
+        </td>
+        <td>
+          <select class="sv-page" onchange="renderAll()">
+            <option value="1" ${Number(item.page) === 1 ? "selected" : ""}>第 1 頁</option>
+            <option value="2" ${Number(item.page) === 2 ? "selected" : ""}>第 2 頁</option>
+          </select>
+        </td>
+        <td>
+          <select class="sv-cat" onchange="renderAll()">
+            ${buildCatOptions(item.cat)}
+          </select>
+        </td>
+        <td><input type="text" class="sv-name" value="${item.name}" oninput="renderAll()" /></td>
+        <td><input type="text" class="sv-qty" value="${item.qty}" oninput="renderAll()" /></td>
+        <td><input type="text" class="sv-note" value="${item.note}" oninput="renderAll()" /></td>
+        <td style="text-align:center;">
+          <button type="button" class="btn-del" onclick="removeRow(this)">刪除</button>
+        </td>
+      `;
+      tbody.appendChild(tr);
+    }
+
+    function addServiceRow() {
+      appendServiceRow({ page: 1, cat: "出殯奠禮", name: "自訂禮儀項目", qty: "1 式", note: "", checked: true });
+      renderAll();
+    }
+
+    function appendAddonRow(item = { checked: true, name: "", qty: 1, unit: "式", price: 0, note: "" }) {
+      const tbody = document.getElementById("addonEditorRows");
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td style="text-align:center;">
+          <input type="checkbox" class="ed-check" ${item.checked ? "checked" : ""} onchange="renderAll()" />
+        </td>
+        <td><input type="text" class="ed-name" value="${item.name}" oninput="renderAll()" /></td>
+        <td><input type="number" class="ed-qty" value="${item.qty}" step="0.5" min="0" oninput="renderAll()" /></td>
+        <td><input type="text" class="ed-unit" value="${item.unit}" oninput="renderAll()" /></td>
+        <td><input type="number" class="ed-price" value="${item.price}" step="100" min="0" oninput="renderAll()" /></td>
+        <td><input type="text" class="ed-note" value="${item.note}" oninput="renderAll()" /></td>
+        <td style="text-align:center;">
+          <button type="button" class="btn-del" onclick="removeRow(this)">刪除</button>
+        </td>
+      `;
+      tbody.appendChild(tr);
+    }
+
+    function removeRow(btn) {
+      const row = btn.closest("tr");
+      if (row) {
+        row.remove();
+        renderAll();
+      }
+    }
+
+    function addCustomRow() {
+      appendAddonRow({ checked: true, name: "自訂更添項目", qty: 1, unit: "式", price: 0, note: "" });
+      renderAll();
+    }
+
+    function initEditors() {
+      const sBody = document.getElementById("serviceEditorRows");
+      sBody.innerHTML = "";
+      defaultServiceItems.forEach((item) => appendServiceRow(item));
+
+      const aBody = document.getElementById("addonEditorRows");
+      aBody.innerHTML = "";
+      defaultAddons.forEach((item) => appendAddonRow(item));
+
+      renderAll();
+    }
+
+    function resetToDefault() {
+      const confirmed = confirm("確定要恢復所有預設禮儀項目、預設更添項目與基礎金額（210,000 元）並清空案名嗎？");
+      if (!confirmed) return;
+
+      document.getElementById("inBasePrice").value = DEFAULT_BASE_PRICE;
+      const caseInput = document.getElementById("inCaseName");
+      caseInput.value = "";
+      initEditors();
+      caseInput.focus();
+    }
+
+    function formatQtyText(qty, unit) {
+      if (unit === "億" && qty % 1 !== 0) {
+        const whole = Math.floor(qty);
+        const wan = Math.round((qty - whole) * 10000);
+        return `${whole} 億 ${wan / 1000} 千萬`;
+      }
+      return `${qty} ${unit}`;
+    }
+
+    function renderServicePage(pageNum, targetTbodyId) {
+      const tbody = document.getElementById(targetTbodyId);
+      tbody.innerHTML = "";
+
+      const rows = Array.from(document.querySelectorAll("#serviceEditorRows tr")).filter(
+        (tr) => Number(tr.querySelector(".sv-page").value) === pageNum && tr.querySelector(".sv-check").checked
+      );
+
+      let currentCat = "";
+      rows.forEach((row, idx) => {
+        const cat = row.querySelector(".sv-cat").value;
+        const name = row.querySelector(".sv-name").value.trim();
+        const qty = row.querySelector(".sv-qty").value.trim();
+        const note = row.querySelector(".sv-note").value.trim();
+
+        if (cat !== currentCat) {
+          currentCat = cat;
+          const catTr = document.createElement("tr");
+          catTr.className = "cat-row";
+          catTr.innerHTML = `<td colspan="3">${cat}</td>`;
+          tbody.appendChild(catTr);
+        }
+
+        const nextRow = rows[idx + 1];
+        const nextCat = nextRow ? nextRow.querySelector(".sv-cat").value : "";
+        const isLastInCat = !nextRow || nextCat !== cat;
+
+        const itemTr = document.createElement("tr");
+        itemTr.className = "item-row" + (isLastInCat ? " last-in-cat" : "");
+        itemTr.innerHTML = `
+          <td class="col-sname">${name}</td>
+          <td class="col-sqty">${qty}</td>
+          <td class="col-snote">${note}</td>
+        `;
+        tbody.appendChild(itemTr);
+      });
+    }
+
+    function collectQuoteData() {
+      const caseName = document.getElementById("inCaseName").value.trim();
+      const dateText = document.getElementById("inDateText").value.trim();
+      const staffName = document.getElementById("inStaffName").value.trim();
+      const token = document.getElementById("inAuthToken").value.trim();
+      const basePrice = Number(document.getElementById("inBasePrice").value) || 0;
+
+      let addonSum = 0;
+      const selectedAddons = [];
+
+      document.querySelectorAll("#addonEditorRows tr").forEach((row) => {
+        const checked = row.querySelector(".ed-check").checked;
+        if (!checked) return;
+
+        const name = row.querySelector(".ed-name").value.trim();
+        const qty = Number(row.querySelector(".ed-qty").value) || 0;
+        const unit = row.querySelector(".ed-unit").value.trim();
+        const price = Number(row.querySelector(".ed-price").value) || 0;
+        const note = row.querySelector(".ed-note").value.trim();
+
+        const rowTotal = Math.round(qty * price);
+        addonSum += rowTotal;
+
+        selectedAddons.push({
+          name,
+          qtyText: formatQtyText(qty, unit),
+          total: rowTotal,
+          note
+        });
+      });
+
+      const grandTotal = basePrice + addonSum;
+      return {
+        token,
+        staffName,
+        caseName,
+        dateText,
+        basePrice,
+        addonTotal: addonSum,
+        grandTotal,
+        addons: selectedAddons
+      };
+    }
+
+    async function saveToGoogleSheet() {
+      const statusEl = document.getElementById("saveStatus");
+      const data = collectQuoteData();
+
+      if (!data.token) {
+        statusEl.style.color = "#b91c1c";
+        statusEl.textContent = "請先輸入存檔暗號";
+        return;
+      }
+
+      if (!GAS_WEB_APP_URL || GAS_WEB_APP_URL.includes("請填入你的_Apps_Script_網址_")) {
+        statusEl.style.color = "#b91c1c";
+        statusEl.textContent = "尚未設定 GAS_WEB_APP_URL 網址";
+        return;
+      }
+
+      statusEl.style.color = "#1d4ed8";
+      statusEl.textContent = "正在傳送至 Google Sheet...";
+
+      try {
+        await fetch(GAS_WEB_APP_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(data)
+        });
+        statusEl.style.color = "#0f766e";
+        statusEl.textContent = "已送出存檔請求（請至 Quotes 工作表確認）";
+      } catch (err) {
+        statusEl.style.color = "#b91c1c";
+        statusEl.textContent = "傳送失敗：" + err.message;
+      }
+    }
+
+    function renderAll() {
+      const caseName = document.getElementById("inCaseName").value.trim() || "   ";
+      const dateText = document.getElementById("inDateText").value.trim() || "   ";
+      const basePrice = Number(document.getElementById("inBasePrice").value) || 0;
+
+      document.getElementById("outCaseName1").textContent = caseName;
+      document.getElementById("outDateText1").textContent = dateText;
+      document.getElementById("outBaseAmount").textContent = fmtNum(basePrice);
+
+      renderServicePage(1, "servicePage1Body");
+      renderServicePage(2, "servicePage2Body");
+
+      const outBody = document.getElementById("outAddonBody");
+      outBody.innerHTML = "";
+      let addonSum = 0;
+
+      document.querySelectorAll("#addonEditorRows tr").forEach((row) => {
+        const checked = row.querySelector(".ed-check").checked;
+        if (!checked) return;
+
+        const name = row.querySelector(".ed-name").value.trim();
+        const qty = Number(row.querySelector(".ed-qty").value) || 0;
+        const unit = row.querySelector(".ed-unit").value.trim();
+        const price = Number(row.querySelector(".ed-price").value) || 0;
+        const note = row.querySelector(".ed-note").value.trim();
+
+        const rowTotal = Math.round(qty * price);
+        addonSum += rowTotal;
+
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${name}</td>
+          <td class="text-center">${formatQtyText(qty, unit)}</td>
+          <td class="text-right">${rowTotal > 0 ? fmtNum(rowTotal) : ""}</td>
+          <td>${note}</td>
+        `;
+        outBody.appendChild(tr);
+      });
+
+      const grandTotal = basePrice + addonSum;
+      document.getElementById("outAddonTotal").textContent = fmtNum(addonSum);
+      document.getElementById("outSummaryBase").textContent = fmtNum(basePrice);
+      document.getElementById("outSummaryAddon").textContent = fmtNum(addonSum);
+      document.getElementById("outGrandTotal").textContent = fmtNum(grandTotal);
+    }
+
+    initEditors();
+  </script>
+</body>
+</html>
